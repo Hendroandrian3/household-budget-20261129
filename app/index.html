@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget for the Rivera Family</title>
+<meta name="description" content="Hearth & Ledger: a plain, working household budget. Track income and spending, set category budgets, watch the bills, and save toward goals — all in the browser, no account, no network.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">⌂</span> Hearth &amp; Ledger</a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/report" data-route="report">Monthly Report</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Hearth &amp; Ledger</strong> — the Rivera household budget, November 2026. Your figures live only in this browser (local storage); nothing is sent anywhere. <a href="#/report">See the month in full</a> or <button type="button" class="linklike" id="reset-demo">reset the demo figures</button>.</p>
+  </div>
+</footer>
+</body>
+</html>
