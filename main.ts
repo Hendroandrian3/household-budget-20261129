@@ -1,3 +1,13 @@
+// Hearth & Ledger — household budget site for the Rivera family (make.fun
+// best-household-budget-site-20261126-1457). This hand-in program is the
+// kit's starter main.ts with one change: this header, naming the entry it
+// hands in. Everything below is the starter as handed out: it copies app/
+// and screenshots/ beside this file to /output and writes
+// /output/dossier.json with the vendored make.fun library. The site itself
+// lives in app/ — six hash-routed pages over the Rivera household's
+// November 2026 figures ($7,775 income, $4,086.29 spent, 47% saved) —
+// and its screenshots are real headless-Chrome renders in screenshots/.
+
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
